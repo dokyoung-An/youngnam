@@ -1,0 +1,351 @@
+{
+  "projects": [
+    {
+      "id": "P001",
+      "title": "성남 대왕판교로 확장공사 설계",
+      "category": "도로",
+      "businessType": "토목설계",
+      "client": "경기도 성남시",
+      "period": {
+        "start": "2023-03",
+        "end": "2024-12"
+      },
+      "location": {
+        "address": "경기도 성남시 분당구 대왕판교로",
+        "coordinates": {
+          "lat": 37.3595,
+          "lng": 127.1052
+        }
+      },
+      "budget": "120억원",
+      "description": "대왕판교로 4차선에서 6차선 확장 및 지하차도 신설 설계. 교통 혼잡 완화 및 보행자 안전 확보를 위한 종합 설계",
+      "features": [
+        "4→6차선 확장 (총 연장 2.3km)",
+        "지하차도 2개소 신설",
+        "보행자 전용 육교 3개소",
+        "BIM 기반 3D 설계",
+        "교통영향평가 수행"
+      ],
+      "images": [
+        "/images/projects/p001/main.jpg",
+        "/images/projects/p001/detail-01.jpg",
+        "/images/projects/p001/detail-02.jpg"
+      ],
+      "thumbnail": "/images/projects/p001/thumb.jpg",
+      "status": "completed",
+      "tags": ["도로", "토목설계", "BIM", "교통"]
+    },
+    {
+      "id": "P002",
+      "title": "한강 OO대교 구조설계",
+      "category": "교량",
+      "businessType": "구조설계",
+      "client": "서울특별시",
+      "period": {
+        "start": "2022-06",
+        "end": "2024-08"
+      },
+      "location": {
+        "address": "서울특별시 영등포구 여의도동",
+        "coordinates": {
+          "lat": 37.5326,
+          "lng": 126.9343
+        }
+      },
+      "budget": "350억원",
+      "description": "한강을 가로지르는 현수교 구조설계. 총 연장 1.2km, 주탑 높이 120m의 랜드마크형 교량",
+      "features": [
+        "현수교 형식 (주경간 600m)",
+        "내진 설계 1등급",
+        "친환경 LED 경관조명",
+        "보행자/자전거 전용 차로",
+        "풍동실험 및 구조해석"
+      ],
+      "images": [
+        "/images/projects/p002/main.jpg",
+        "/images/projects/p002/night.jpg"
+      ],
+      "thumbnail": "/images/projects/p002/thumb.jpg",
+      "status": "completed",
+      "tags": ["교량", "구조설계", "현수교", "내진설계"]
+    },
+    {
+      "id": "P003",
+      "title": "인천 OO 하수처리장 증설공사",
+      "category": "상하수도",
+      "businessType": "상하수도",
+      "client": "인천광역시",
+      "period": {
+        "start": "2023-01",
+        "end": "2025-12"
+      },
+      "location": {
+        "address": "인천광역시 서구",
+        "coordinates": {
+          "lat": 37.5456,
+          "lng": 126.6764
+        }
+      },
+      "budget": "280억원",
+      "description": "일 처리용량 50,000톤 규모의 하수처리장 증설 설계. 고도처리 공법 적용",
+      "features": [
+        "일 처리용량 50,000톤 증설",
+        "고도처리 (A2O 공법)",
+        "악취방지시설 설계",
+        "슬러지 감량화 시스템",
+        "에너지 자립률 30% 달성"
+      ],
+      "images": [
+        "/images/projects/p003/main.jpg",
+        "/images/projects/p003/facility.jpg"
+      ],
+      "thumbnail": "/images/projects/p003/thumb.jpg",
+      "status": "ongoing",
+      "tags": ["상하수도", "환경", "하수처리", "친환경"]
+    },
+    {
+      "id": "P004",
+      "title": "경기 남부 순환도로 환경영향평가",
+      "category": "환경",
+      "businessType": "환경영향평가",
+      "client": "국토교통부",
+      "period": {
+        "start": "2023-09",
+        "end": "2024-06"
+      },
+      "location": {
+        "address": "경기도 화성시 ~ 평택시",
+        "coordinates": {
+          "lat": 37.1989,
+          "lng": 126.9910
+        }
+      },
+      "budget": "15억원",
+      "description": "총 연장 32km 도로 건설에 따른 환경영향평가 및 저감방안 수립",
+      "features": [
+        "대기질/수질/소음진동 평가",
+        "생태계 영향 조사",
+        "주민 의견 수렴",
+        "친환경 저감방안 제시",
+        "사후환경영향조사 계획"
+      ],
+      "images": [
+        "/images/projects/p004/main.jpg"
+      ],
+      "thumbnail": "/images/projects/p004/thumb.jpg",
+      "status": "completed",
+      "tags": ["환경영향평가", "도로", "생태계", "친환경"]
+    },
+    {
+      "id": "P005",
+      "title": "부산 OO터널 안전진단",
+      "category": "터널",
+      "businessType": "안전진단",
+      "client": "부산광역시",
+      "period": {
+        "start": "2024-01",
+        "end": "2024-03"
+      },
+      "location": {
+        "address": "부산광역시 해운대구",
+        "coordinates": {
+          "lat": 35.1796,
+          "lng": 129.0756
+        }
+      },
+      "budget": "8억원",
+      "description": "준공 15년 경과 터널의 정밀안전진단 및 보수보강 방안 수립",
+      "features": [
+        "외관조사 및 균열 측정",
+        "내진성능 평가",
+        "라이닝 두께 측정",
+        "누수 및 백태 조사",
+        "보수보강 우선순위 도출"
+      ],
+      "images": [
+        "/images/projects/p005/main.jpg",
+        "/images/projects/p005/inspection.jpg"
+      ],
+      "thumbnail": "/images/projects/p005/thumb.jpg",
+      "status": "completed",
+      "tags": ["터널", "안전진단", "유지관리", "내진"]
+    },
+    {
+      "id": "P006",
+      "title": "평택 OO 산업단지 조성사업 토목설계",
+      "category": "산업단지",
+      "businessType": "토목설계",
+      "client": "한국산업단지공단",
+      "period": {
+        "start": "2023-05",
+        "end": "2025-04"
+      },
+      "location": {
+        "address": "경기도 평택시",
+        "coordinates": {
+          "lat": 36.9921,
+          "lng": 127.1125
+        }
+      },
+      "budget": "450억원",
+      "description": "약 150만㎡ 규모의 첨단산업단지 조성을 위한 토목설계 및 인허가",
+      "features": [
+        "부지조성 (150만㎡)",
+        "도로 및 교통시설",
+        "상하수도 인프라",
+        "우수/오수 처리시설",
+        "친환경 녹지 조성"
+      ],
+      "images": [
+        "/images/projects/p006/main.jpg",
+        "/images/projects/p006/masterplan.jpg"
+      ],
+      "thumbnail": "/images/projects/p006/thumb.jpg",
+      "status": "ongoing",
+      "tags": ["산업단지", "토목설계", "부지조성", "인프라"]
+    },
+    {
+      "id": "P007",
+      "title": "강릉 OO댐 보강공사 설계",
+      "category": "댐",
+      "businessType": "구조설계",
+      "client": "한국수자원공사",
+      "period": {
+        "start": "2022-11",
+        "end": "2024-10"
+      },
+      "location": {
+        "address": "강원도 강릉시",
+        "coordinates": {
+          "lat": 37.7556,
+          "lng": 128.8961
+        }
+      },
+      "budget": "200억원",
+      "description": "노후 댐 안전성 강화를 위한 보강 설계 및 누수 방지 대책",
+      "features": [
+        "댐체 안정성 해석",
+        "여수로 보강 설계",
+        "누수 방지 그라우팅",
+        "계측시스템 현대화",
+        "내진보강 (규모 6.5 대응)"
+      ],
+      "images": [
+        "/images/projects/p007/main.jpg",
+        "/images/projects/p007/analysis.jpg"
+      ],
+      "thumbnail": "/images/projects/p007/thumb.jpg",
+      "status": "completed",
+      "tags": ["댐", "구조설계", "안전", "내진보강"]
+    },
+    {
+      "id": "P008",
+      "title": "대전 도시철도 2호선 정거장 구조설계",
+      "category": "철도",
+      "businessType": "구조설계",
+      "client": "대전광역시",
+      "period": {
+        "start": "2024-02",
+        "end": "2025-12"
+      },
+      "location": {
+        "address": "대전광역시 서구",
+        "coordinates": {
+          "lat": 36.3504,
+          "lng": 127.3845
+        }
+      },
+      "budget": "180억원",
+      "description": "지하 3층 규모 도시철도 정거장 5개소 구조설계",
+      "features": [
+        "지하역사 5개소 설계",
+        "개착식 공법 적용",
+        "PSC 구조 설계",
+        "승강장 안전문 시스템",
+        "배수 및 환기 시스템"
+      ],
+      "images": [
+        "/images/projects/p008/main.jpg",
+        "/images/projects/p008/station.jpg"
+      ],
+      "thumbnail": "/images/projects/p008/thumb.jpg",
+      "status": "ongoing",
+      "tags": ["철도", "구조설계", "지하구조물", "도시철도"]
+    },
+    {
+      "id": "P009",
+      "title": "제주 해안도로 경관개선사업",
+      "category": "도로",
+      "businessType": "토목설계",
+      "client": "제주특별자치도",
+      "period": {
+        "start": "2023-07",
+        "end": "2024-09"
+      },
+      "location": {
+        "address": "제주특별자치도 서귀포시",
+        "coordinates": {
+          "lat": 33.2541,
+          "lng": 126.5600
+        }
+      },
+      "budget": "95억원",
+      "description": "해안 경관을 살린 친환경 도로 정비 및 자전거도로 조성",
+      "features": [
+        "경관 보전형 도로 정비",
+        "자전거 전용도로 5km",
+        "전망대 및 휴게시설",
+        "해안 식생 복원",
+        "야간 경관조명 설계"
+      ],
+      "images": [
+        "/images/projects/p009/main.jpg",
+        "/images/projects/p009/coast.jpg"
+      ],
+      "thumbnail": "/images/projects/p009/thumb.jpg",
+      "status": "completed",
+      "tags": ["도로", "경관", "친환경", "자전거도로"]
+    },
+    {
+      "id": "P010",
+      "title": "수원 OO 재개발지구 상하수도 설계",
+      "category": "상하수도",
+      "businessType": "상하수도",
+      "client": "수원시 도시공사",
+      "period": {
+        "start": "2024-03",
+        "end": "2025-06"
+      },
+      "location": {
+        "address": "경기도 수원시 팔달구",
+        "coordinates": {
+          "lat": 37.2636,
+          "lng": 127.0286
+        }
+      },
+      "budget": "65억원",
+      "description": "재개발지구 내 상하수도 인프라 전면 재구축",
+      "features": [
+        "상수관로 15km 신설",
+        "하수관로 12km 재정비",
+        "우수 저류조 3개소",
+        "스마트 계량시스템",
+        "노후관 전면 교체"
+      ],
+      "images": [
+        "/images/projects/p010/main.jpg"
+      ],
+      "thumbnail": "/images/projects/p010/thumb.jpg",
+      "status": "ongoing",
+      "tags": ["상하수도", "재개발", "스마트시티", "인프라"]
+    }
+  ],
+  "statistics": {
+    "totalProjects": 150,
+    "ongoingProjects": 38,
+    "completedProjects": 112,
+    "totalBudget": "8,500억원",
+    "employees": 85,
+    "foundedYear": 1995
+  }
+}

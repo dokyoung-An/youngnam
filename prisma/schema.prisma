@@ -1,0 +1,48 @@
+// 영남엔지니어링 — 뉴스·공지 (크롤링 확장 대비)
+// 로컬: DATABASE_URL="file:./dev.db"
+// 운영: PostgreSQL 등으로 provider 만 교체 가능
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model NewsPost {
+  id     String @id @default(cuid())
+  /// 기획서 탭: "news" | "notice"
+  category String
+
+  title   String
+  /// HTML 본문 (상세 표시)
+  content String @default("")
+  summary String?
+
+  thumbnail String?
+  source    String?
+  sourceUrl String?
+
+  views     Int     @default(0)
+  /// 목록에서 '공지' 뱃지
+  isNotice  Boolean @default(false)
+  /// 상단 고정
+  isPinned  Boolean @default(false)
+
+  /// 크롤링 출처 식별자 (예: MOLIT, CONSTRUCTION_ECON)
+  crawlSource String?
+  /// 외부 사이트 기사·글 ID (중복 방지)
+  externalId String?
+  /// 원본 응답 JSON 등 (디버그·재처리용)
+  rawPayload  String?
+
+  publishedAt DateTime
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([crawlSource, externalId])
+  @@index([category, publishedAt])
+  @@index([category, views])
+}
